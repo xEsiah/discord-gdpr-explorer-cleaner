@@ -35,4 +35,3 @@ jobs:
         with:
           name: Discord-GDPR-Explorer-Cleaner-windows
           path: dist/*.exe
-EOF

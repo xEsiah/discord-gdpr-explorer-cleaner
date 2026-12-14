@@ -119,3 +119,16 @@ Le script de fumée vérifie l'import, le comptage, la recherche, la galerie, le
 - Le mode `scan` s'appuie sur l'endpoint de recherche interne de Discord, qui peut changer sans préavis (Undiscord rencontre le même problème).
 - Pas encore de reconnaissance des messages supprimés côté serveur dans l'index : un dry-run peut lister des messages déjà partis (la suppression renverra alors 404 et sera comptée comme « ignoré »).
 - Pas encore de téléchargement incrémental/reprise sur coupure réseau.
+
+---
+
+## English
+
+Discord GDPR Explorer & Cleaner is a local tool to browse, search, export and clean up your own Discord messages from an exported data package (ZIP).
+
+- Runs locally only, bound to `127.0.0.1`.
+- Docker + Makefile workflow.
+- Deletion defaults to dry-run and requires explicit confirmation.
+- Token is kept in `sessionStorage` only, never persisted or logged.
+
+See `docs/API.md` for the API contract.
