@@ -1,0 +1,16 @@
+services:
+  undiscord:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: undiscord-explorer:latest
+    container_name: undiscord-explorer
+    # 127.0.0.1 seulement : l'API peut recevoir un token Discord, on ne l'expose pas au réseau.
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      # Index SQLite, uploads temporaires et ZIP générés persistent entre les redémarrages.
+      - ./data:/app/data
+    environment:
+      PYTHONUNBUFFERED: "1"
+    restart: unless-stopped
