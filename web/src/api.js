@@ -1,5 +1,5 @@
 /**
- * Wrapper fetch pour l'API UnDiscord Explorer.
+ * Wrapper fetch pour l'API Discord GDPR Explorer & Cleaner.
  * Toutes les requêtes passent par des URL relatives `/api/...` (proxy Vite en dev).
  *
  * Le token Discord vit UNIQUEMENT dans sessionStorage : jamais localStorage,

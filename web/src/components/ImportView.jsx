@@ -89,7 +89,7 @@ export default function ImportView({ status, onImported, onExplore, toast }) {
           <span className="import-logo">
             <FileArchive size={34} />
           </span>
-          <h1>UnDiscord Explorer</h1>
+          <h1>Discord GDPR Explorer & Cleaner</h1>
           <p>
             Explorez, recherchez et exportez votre pack de données Discord — 100 % en local, sans envoyer
             vos données à un tiers.

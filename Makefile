@@ -1,4 +1,4 @@
-# UnDiscord Explorer — raccourcis d'administration
+# Discord GDPR Explorer & Cleaner — raccourcis d'administration
 SHELL := /bin/bash
 COMPOSE ?= docker compose
 DEV_COMPOSE ?= docker compose -f docker-compose.dev.yml
@@ -13,7 +13,7 @@ SERVICE ?= undiscord
         import sample test dev dev-down dev-logs frontend install clean reset-db reset
 
 help: ## Affiche cette aide
-	@echo "UnDiscord Explorer — commandes disponibles :"
+	@echo "Discord GDPR Explorer & Cleaner — commandes disponibles :"
 	@grep -E '^[a-zA-Z_-]+:.*?## .*$$' $(MAKEFILE_LIST) \
 		| sort \
 		| awk 'BEGIN {FS = ":.*?## "}; {printf "  \033[36m%-14s\033[0m %s\n", $$1, $$2}'

@@ -1,4 +1,4 @@
-# UnDiscord Explorer
+# Discord GDPR Explorer & Cleaner
 
 Un « client Discord » **en lecture seule** construit à partir du pack de données Discord (GDPR) : navigation dans toutes les conversations, recherche, galerie de pièces jointes, téléchargement en masse, et suppression en masse de **tes propres** messages.
 
