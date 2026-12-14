@@ -1,0 +1,38 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build frontend
+        working-directory: web
+        run: |
+          npm install
+          npm run build
+      - name: Install Python deps
+        run: |
+          pip install -r requirements.txt pyinstaller
+      - name: Build exe
+        run: |
+          pyinstaller --noconfirm --onefile --name "Discord-GDPR-Explorer-Cleaner" ^
+            --add-data "web/dist;web/dist" ^
+            --add-data "backend;backend" ^
+            launcher.py
+      - name: Create release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*.exe
+          generate_release_notes: true
+EOF
